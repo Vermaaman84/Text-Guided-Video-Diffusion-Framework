@@ -1,0 +1,28 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+aiofiles==23.2.1
+httpx==0.27.0
+
+# AI / ML stack
+torch==2.2.2
+torchvision==0.17.2
+diffusers==0.28.0
+transformers==4.41.1
+accelerate==0.30.0
+safetensors==0.4.3
+
+# Image / video processing
+opencv-python-headless==4.9.0.80
+Pillow==10.3.0
+numpy==1.26.4
+scipy==1.13.0
+scikit-image==0.23.2    # For accurate SSIM computation (Wang et al. 2004)
+
+# CLIP (HuggingFace)
+ftfy==6.2.0
+regex==2024.5.15
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.7.1
